@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>String Analyzer with Boxes</title>
+    <link rel="stylesheet" href="proj.css">
+</head>
+<body>
+
+    <input type="text" id="inputString" placeholder="Enter a string" />
+    <button onclick="analyze()"> Convert </button>
+
+    <div class="result-box">
+        <label>Length:</label>
+        <span id="length"></span>
+    </div>
+    <div class="result-box">
+        <label>Uppercase:</label>
+        <span id="uppercase"></span>
+    </div>
+    <div class="result-box">
+        <label>Lowercase:</label>
+        <span id="lowercase"></span>
+    </div>
+    <div class="result-box">
+        <label>Middle character:</label>
+        <span id="middle"></span>
+    </div>
+    <div class="result-box">
+        <label>Total words:</label>
+        <span id="words"></span>
+    </div>
+    <div class="result-box">
+        <label>Vowels count:</label>
+        <span id="vowels"></span>
+    </div>
+    <div class="result-box">
+        <label>Consonants:</label>
+        <span id="consonants"></span>
+    </div>
+    <div class="result-box">
+        <label>Camel case:</label>
+        <span id="camelcase"></span>
+    </div>
+
+    <script src="proj.js"></script>
+</body>
+</html>
